@@ -1,0 +1,60 @@
+.emi {
+  max-width: 26rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  font-family: system-ui, sans-serif;
+  color: #14302b;
+  background: #fff;
+}
+.emi h1 {
+  font-size: 1.4rem;
+  margin: 0 0 1.25rem;
+}
+.emi .field {
+  margin-bottom: 1rem;
+}
+.emi label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.9rem;
+}
+.emi .row {
+  display: flex;
+  gap: 0.5rem;
+}
+.emi input,
+.emi select {
+  font: inherit;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid #9db5af;
+  border-radius: 6px;
+  background: #fff;
+  color: inherit;
+}
+.emi input {
+  flex: 1;
+  min-width: 0;
+}
+.emi input[aria-invalid="true"] {
+  border-color: #b3261e;
+}
+.emi :focus-visible {
+  outline: 2px solid #0f766e;
+  outline-offset: 2px;
+}
+.emi .error {
+  color: #b3261e;
+  font-size: 0.85rem;
+  margin: 0.3rem 0 0;
+}
+.emi .results{
+  background: #eaf4f1;
+  padding: 1rem;
+}
+.emi .result {
+  margin-top: 1.5rem;
+  border-radius: 10px;
+}
+.emi .results p {
+  margin: 0;
+}
